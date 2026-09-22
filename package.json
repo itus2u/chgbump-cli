@@ -7,6 +7,7 @@
   "author": "itus2u",
   "scripts": {
     "check": "node --experimental-strip-types --check src/chgbump.ts",
-    "test": "node --experimental-strip-types --test tests/*.test.ts"
+    "test": "node --experimental-strip-types --test tests/*.test.ts",
+    "start": "node --experimental-strip-types src/chgbump.ts"
   }
 }
